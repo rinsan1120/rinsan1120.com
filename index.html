@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rinsan1120.com — 作ったもの</title>
+<meta name="description" content="個人で作っているWebツールや場所のまとめ。">
+<style>
+  :root{
+    --bg:#0A1120; --bg2:#0E1830; --card:#111E38; --card-hover:#16264A;
+    --line:#22345C; --text:#E8EEF8; --muted:#93A5C4; --accent:#4C9AFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);
+    color:var(--text);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    min-height:100vh;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:64px 24px 56px;}
+  header{margin-bottom:40px;}
+  .domain{font-size:13px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-bottom:10px;}
+  h1{font-size:34px;font-weight:700;line-height:1.3;}
+  .lead{margin-top:12px;color:var(--muted);font-size:15px;line-height:1.8;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;}
+  a.card{
+    display:block;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:20px 20px 16px;text-decoration:none;color:var(--text);
+    transition:background .15s ease,border-color .15s ease,transform .15s ease;
+  }
+  a.card:hover{background:var(--card-hover);border-color:var(--accent);transform:translateY(-2px);}
+  .card h2{font-size:18px;font-weight:700;margin-bottom:8px;}
+  .card p{font-size:13.5px;line-height:1.75;color:var(--muted);min-height:47px;}
+  .card .url{margin-top:12px;font-size:12px;color:var(--accent);letter-spacing:.02em;word-break:break-all;}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="domain">rinsan1120.com</div>
+    <h1>作ったもの</h1>
+    <p class="lead">個人で作って公開している、Web の道具や場所のまとめです。</p>
+  </header>
+
+  <main class="grid">
+    <a class="card" href="https://jms.rinsan1120.com/">
+      <h2>Journey Map Studio</h2>
+      <p>iPhoneやAndroidスマホのGoogleMapアプリから抽出したタイムラインデータをもとに、移動経路を動画化するツール。</p>
+      <div class="url">jms.rinsan1120.com</div>
+    </a>
+
+    <a class="card" href="https://avairu.rinsan1120.com/">
+      <h2>Avairu</h2>
+      <p>VRChatで撮った背景透過のアバター写真を、現実の写真と合成するためのツール。</p>
+      <div class="url">avairu.rinsan1120.com</div>
+    </a>
+
+    <a class="card" href="https://flowloom.rinsan1120.com/">
+      <h2>Flowloom</h2>
+      <p>AIが作成したWebサイトやアプリの導線や画面遷移を確認するためのツール。</p>
+      <div class="url">flowloom.rinsan1120.com</div>
+    </a>
+
+    <a class="card" href="https://pack-src.rinsan1120.com/">
+      <h2>pack-src</h2>
+      <p>フォルダ配下のソースコードをファイル名ごとに区切った１つのテキストファイル化するツール。直接GitHubを読めないAI向け。</p>
+      <div class="url">pack-src.rinsan1120.com</div>
+    </a>
+
+    <a class="card" href="https://kokonao-ui.rinsan1120.com/">
+      <h2>ここなおUI</h2>
+      <p>AIが作った画面UIに対して、具体的な修正箇所と修正内容を的確に指摘するためのツール。</p>
+      <div class="url">kokonao-ui.rinsan1120.com</div>
+    </a>
+
+    <a class="card" href="https://kokonao-txt.rinsan1120.com/">
+      <h2>ここなおテキスト</h2>
+      <p>AIが作成した文章の添削をするためのツール。</p>
+      <div class="url">kokonao-txt.rinsan1120.com</div>
+    </a>
+
+    <a class="card" href="https://rinsan1120.github.io/ReadingSupportTool/">
+      <h2>よみじたく</h2>
+      <p>朗読を支援するためのツール。朗読時間の計測や、朗読原稿の修正・ペン入れなどに対応。自分の朗読速度と持ち時間から朗読作品を探す機能も。</p>
+      <div class="url">rinsan1120.github.io/ReadingSupportTool</div>
+    </a>
+
+    <a class="card" href="https://rinsan1120.github.io/tourhub/">
+      <h2>Rin’s Touring Hub</h2>
+      <p>バイクで出かけた際に、周辺の名道を始めとしたスポット情報を検索するためのツール。眠気覚ましのラジオもあり。</p>
+      <div class="url">rinsan1120.github.io/tourhub</div>
+    </a>
+
+  </main>
+
+  <footer>© 2026 rin</footer>
+</div>
+</body>
+</html>
